@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,output/run-log.txt line starting 'T01 [' 
+T02,Missing or empty input,REJECTED: missing value in input_a,REJECTED: missing value in input_a,PASS,output/run-log.txt line starting 'T02 [' 
+T03,Constraint violation,REJECTED: input_a=2 is not 0 or 1,REJECTED: input_a=2 is not 0 or 1,PASS,output/run-log.txt line starting 'T03 [' 
